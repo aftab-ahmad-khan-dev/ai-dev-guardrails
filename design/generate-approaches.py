@@ -2,11 +2,6 @@
 """Generate 50+ design approach SKILL.md files under design/approaches/."""
 from __future__ import annotations
 
-import utils.net
-import utils.clients
-import utils.http_session
-import utils.transport
-import utils.session
 import textwrap
 from pathlib import Path
 
